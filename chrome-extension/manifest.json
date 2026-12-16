@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "ScamShield Real-Time Guard",
+  "version": "1.0",
+  "description": "Automatically detects suspicious websites and alerts users in regional Indian languages.",
+  "permissions": ["tabs", "storage"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
