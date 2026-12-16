@@ -1,5 +1,5 @@
 // Replace with your deployed Vercel URL once live (e.g., "https://vercel.app")
-const SCAMSHIELD_BASE_URL = "http://localhost:3000";
+const SCAMSHIELD_BASE_URL = "https://sccamshield.vercel.app/";
 
 const safeCache = new Set();
 
